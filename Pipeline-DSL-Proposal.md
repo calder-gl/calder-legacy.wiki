@@ -75,7 +75,7 @@ position: !Texture2D
   wrapT: CLAMP_TO_EDGE
 
 # Alternatively, use default values for texture fields (and throw an error if something
-# like width or height isn't specified
+# like width or height isn't specified)
 normal: !Texture2D { type: RGBA, width: !Ref width, height: !Ref height, format: FLOAT }
 diffuse: !Texture2D { type: RGBA, width: !Ref width, height: !Ref height }
 ao: !Texture2D { type: RGBA, width: !Ref width, height: !Ref height, format: FLOAT }

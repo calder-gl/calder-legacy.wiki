@@ -211,7 +211,7 @@ Here are the different top-level components that I believe we need to be able to
 
 ## Proposal 2: Have separate compile-time Javascript
 
-The basic idea here is to use Javascript to generate the exact same thing that you would encode in the YAML. We still need to represent the transformation as data rather than a program, but if we use a program to generate this data at compile time, then essentially we are letting the end user create their own macros for parts they find verbose and can use any Javascript libraries they want to generate the schema Calder expects. Calder then generates more JAvascript code, which is what gets run in the browser.
+The basic idea here is to use Javascript to generate the exact same thing that you would encode in the YAML. We still need to represent the transformation as data rather than a program, but if we use a program to generate this data at compile time, then essentially we are letting the end user create their own macros for parts they find verbose and can use any Javascript libraries they want to generate the schema Calder expects. Calder then generates more Javascript code, which is what gets run in the browser.
 
 ```js
 import * from 'calder-gl';

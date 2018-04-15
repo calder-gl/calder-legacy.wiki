@@ -151,7 +151,7 @@ draw: !Command
 
 Usage in JS:
 ```js
-import sao from './sao'; // Calder generates a js module for oyu to import
+import sao from './sao'; // Calder generates a js module for you to import
 
 const canvas = document.getElementById('stage');
 const gl = canvas.getContext('webgl');
